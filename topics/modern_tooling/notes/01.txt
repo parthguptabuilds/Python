@@ -1,0 +1,22 @@
+write code
+manage enviroment
+install dependencies
+debug
+format
+type check
+version control
+collaborate
+deploy
+
+
+
+
+write
+manage enviroment
+install dependencies
+debug
+format
+type check
+version control
+collaborate
+deploy
