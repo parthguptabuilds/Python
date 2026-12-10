@@ -1,0 +1,56 @@
+create
+serialize
+store/send
+transmit
+recieve
+deserialize
+process and use
+
+
+
+create 
+serialize
+store/send
+transmit
+
+create
+serialize
+store/send
+trasmit
+
+create
+serialize
+store/send
+transmit
+recieve
+deserialize
+process and use
+
+
+
+create
+serialze
+store/send
+transmit
+recieve
+deserilaze
+proccese and use
+
+
+create
+serialze store/send
+tramsmit
+receive
+deserilaze
+process and use
+
+
+write code
+manage enviroment
+install dependencies
+debug
+format
+type check
+version control
+collaborate
+deploy
